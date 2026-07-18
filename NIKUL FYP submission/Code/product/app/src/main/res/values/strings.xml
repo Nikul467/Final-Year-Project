@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ARCampusTour</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_read_more">Read More</string>
+    <string name="btn_close_map">Read More</string>
+    <string name="building_description_goes_here_it_provides_history_and_context">Building description goes here. It provides history and context.</string>
+    <string name="read_aloud">Read Aloud</string>
+    <string name="building_name">Building Name</string>
+    <string name="btn_close_card">Close Card</string>
+    <string name="building_image">Building Image</string>
+    <string name="royal_holloway_campus_map">Royal Holloway Campus Map</string>
+    <string name="open_satellite_map">Open Satellite Map</string>
+    <string name="background_campus_image">Background Campus Image</string>
+    <string name="help_and_instructions">Help and Instructions</string>
+    <string name="app_logo_icon">App Logo Icon</string>
+    <string name="ar_campus_tour">AR Campus Tour</string>
+    <string name="discover_royal_holloway">Discover Royal Holloway</string>
+    <string name="start_ar_tour">Start AR Tour</string>
+    <string name="ar_campus_tour_v1_0_royal_holloway_university_of_london">AR Campus Tour v1.0\nRoyal Holloway, University of London</string>
+</resources>
